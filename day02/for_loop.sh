@@ -3,9 +3,8 @@
 # This is for and while loops
 
 << comment
- 1 is argument 1 which is folder name
- 2 is start range
- 3 is end rangeask
+ Ansh arwalG here 
+nd this is my modification
 
 comment
 
